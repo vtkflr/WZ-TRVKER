@@ -10,7 +10,7 @@ export const PRESTIGE_CAMOS = [
   {
     id: "terminus",
     name: "Pyroclast Terminus",
-    requirement: "Prestige 1 - Niveau Max",
+    requirement: "Maître Prestige",
     description: "Magma incandescente plus dense avec braises animées.",
     image: "images/camos/terminus.svg"
   },
