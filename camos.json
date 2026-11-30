@@ -27,7 +27,7 @@
       "target_count": 300,
       "unlocked": false,
       "visual_description": "Camouflage animé métallique aux reflets arc-en-ciel changeants selon l'angle de vue.",
-      "image": "assets/camos/warzone/parallax.png"
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-037.webp"
     },
     {
       "id": "wz_mastery_2",
@@ -40,7 +40,7 @@
       "target_count": 200,
       "unlocked": false,
       "visual_description": "Motif topographique ondulé bleu et rouge néon lumineux (revisite animée du camouflage Damas de MW 2019).",
-      "image": "assets/camos/warzone/damascus_reforged.png"
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-038.webp"
     },
     {
       "id": "wz_mastery_3",
@@ -53,7 +53,7 @@
       "target_count": 75,
       "unlocked": false,
       "visual_description": "Camouflage ultime animé parcouru de flux d'énergie bleu électrique et émeraude incandescent.",
-      "image": "assets/camos/warzone/empyros.png"
+      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-039.webp"
     },
     {
       "id": "wz_secret_1",
@@ -156,8 +156,8 @@
         {
           "id": "m4_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -229,8 +229,8 @@
         {
           "id": "han_86_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -302,8 +302,8 @@
         {
           "id": "hyeon_burst_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -375,8 +375,8 @@
         {
           "id": "patriot_xmr_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -448,8 +448,8 @@
         {
           "id": "kastov_762_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -521,8 +521,8 @@
         {
           "id": "oden_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -594,8 +594,8 @@
         {
           "id": "axion_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -667,8 +667,8 @@
         {
           "id": "cronen_squall_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -740,8 +740,8 @@
         {
           "id": "cronen_osprey_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -813,8 +813,8 @@
         {
           "id": "iso_nightshade_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -886,8 +886,8 @@
         {
           "id": "vel_46_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -959,8 +959,8 @@
         {
           "id": "wz55_striga_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1032,8 +1032,8 @@
         {
           "id": "ppsh_41_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1105,8 +1105,8 @@
         {
           "id": "x58_nyx_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1178,8 +1178,8 @@
         {
           "id": "csg_35_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1251,8 +1251,8 @@
         {
           "id": "rezi_12_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1324,8 +1324,8 @@
         {
           "id": "warlord_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1397,8 +1397,8 @@
         {
           "id": "jak_12_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1470,8 +1470,8 @@
         {
           "id": "finn_lmg_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1543,8 +1543,8 @@
         {
           "id": "type_73_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1616,8 +1616,8 @@
         {
           "id": "apoc_338_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1689,8 +1689,8 @@
         {
           "id": "mar_9_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1762,8 +1762,8 @@
         {
           "id": "oris_86_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1835,8 +1835,8 @@
         {
           "id": "mosin_nagant_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1908,8 +1908,8 @@
         {
           "id": "kg7_vulcan_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -1981,8 +1981,8 @@
         {
           "id": "astaroth_57_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2054,8 +2054,8 @@
         {
           "id": "signal_50_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2127,8 +2127,8 @@
         {
           "id": "sang_9mm_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2200,8 +2200,8 @@
         {
           "id": "krait_p68_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2273,8 +2273,8 @@
         {
           "id": "50_gs_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2346,8 +2346,8 @@
         {
           "id": "mojave_357_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2419,8 +2419,8 @@
         {
           "id": "pila_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2492,8 +2492,8 @@
         {
           "id": "rpg_8_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2565,8 +2565,8 @@
         {
           "id": "jokr_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2638,8 +2638,8 @@
         {
           "id": "pm40_anvil_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2711,8 +2711,8 @@
         {
           "id": "fss_carbon_edge_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
@@ -2784,8 +2784,8 @@
         {
           "id": "zlr_talonhawk_prestige_2",
           "name": "Pyroclast Terminus",
-          "tier": "Prestige 1 - Niveau Max",
-          "challenge": "Atteindre le niveau maximum du Prestige d'arme 1 via l'XP d'arme en Warzone.",
+          "tier": "Maître Prestige",
+          "challenge": "Atteindre le Maître Prestige d'arme via l'XP d'arme en Warzone.",
           "unlocked": false,
           "visual_description": "Magma incandescente plus dense avec braises animées.",
           "image": "assets/camos/prestige/pyroclast_terminus.png"
