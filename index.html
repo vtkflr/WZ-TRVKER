@@ -5196,7 +5196,11 @@
 
     function resolveCamoImagePath(path) {
       if (!path) return '';
-      const clean = String(path).replace(/^\/+/, '').replace(/\.webp$/i, '.png');
+      const raw = String(path).trim();
+      if (/^https?:\/\//i.test(raw) || raw.startsWith('data:')) {
+        return raw;
+      }
+      const clean = raw.replace(/^\/+/, '').replace(/\.webp$/i, '.png');
       if (Object.prototype.hasOwnProperty.call(EMBEDDED_PRESTIGE_SVG_URIS, clean)) {
         return EMBEDDED_PRESTIGE_SVG_URIS[clean];
       }

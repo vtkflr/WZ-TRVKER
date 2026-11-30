@@ -27,7 +27,7 @@
       "target_count": 300,
       "unlocked": false,
       "visual_description": "Camouflage animé métallique aux reflets arc-en-ciel changeants selon l'angle de vue.",
-      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-037.webp"
+      "image": "assets/camos/warzone/parallax.png"
     },
     {
       "id": "wz_mastery_2",
@@ -40,7 +40,7 @@
       "target_count": 200,
       "unlocked": false,
       "visual_description": "Motif topographique ondulé bleu et rouge néon lumineux (revisite animée du camouflage Damas de MW 2019).",
-      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-038.webp"
+      "image": "assets/camos/warzone/damascus_reforged.png"
     },
     {
       "id": "wz_mastery_3",
@@ -53,7 +53,7 @@
       "target_count": 75,
       "unlocked": false,
       "visual_description": "Camouflage ultime animé parcouru de flux d'énergie bleu électrique et émeraude incandescent.",
-      "image": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-039.webp"
+      "image": "assets/camos/warzone/empyros.png"
     },
     {
       "id": "wz_secret_1",
