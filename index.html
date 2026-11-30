@@ -600,6 +600,7 @@
             <option value="vaiana:1v2">Vaiana — 1v2</option>
             <option value="vaiana:1v3">Vaiana — 1v3</option>
             <option value="vaiana:1v4">Vaiana — 1v4</option>
+            <option value="vaiana:2v4">Vaiana — 2v4</option>
             <option value="vaiana:Remplissage (2v2)">Vaiana — Remplissage (2v2)</option>
             <option value="vaiana:Remplissage (3v3)">Vaiana — Remplissage (3v3)</option>
             <option value="vaiana:Remplissage (4v4)">Vaiana — Remplissage (4v4)</option>
@@ -2042,10 +2043,10 @@
         }
         if (m.playerCategory === 'vaiana') {
           const sub = m.playerSubOption || m.casualOption || 'Remplissage';
-          return { player: 'vaiana', subOption: ['Remplissage', '1v4'].includes(sub) ? sub : 'Remplissage', isCasual: true };
+          return { player: 'vaiana', subOption: ['Remplissage', '1v4', '2v4'].includes(sub) ? sub : 'Remplissage', isCasual: true };
         }
         const sub = m.casualOption || m.squadFormation || 'Remplissage';
-        return { player: 'vaiana', subOption: ['Remplissage', '1v4'].includes(sub) ? sub : 'Remplissage', isCasual: true };
+        return { player: 'vaiana', subOption: ['Remplissage', '1v4', '2v4'].includes(sub) ? sub : 'Remplissage', isCasual: true };
       }
       if (m.playerCategory === 'tess') {
         const sub = m.playerSubOption === 'Solo (remplissage)' ? 'Remplissage' : (m.playerSubOption || 'Vaiana');
@@ -2309,7 +2310,7 @@
               accent: 'cyan',
               sum: computeStatsSummary(tessList.filter(m => normalizeMatchSquadInfo(m).subOption === sub))
             }))
-          : ['Remplissage', 'Remplissage (2v2)', 'Remplissage (3v3)', 'Remplissage (4v4)', '1v1', '1v2', '1v3', '1v4']
+          : ['Remplissage', 'Remplissage (2v2)', 'Remplissage (3v3)', 'Remplissage (4v4)', '1v1', '1v2', '1v3', '1v4', '2v4']
               .map(sub => ({ list: vaianaList.filter(m => normalizeMatchSquadInfo(m).subOption === sub), sub }))
               .filter(item => item.list.length > 0)
               .map(item => ({
@@ -3132,7 +3133,7 @@
 
 
     function selectModalCasualVaianaSub(opt) {
-      const valid = ['Remplissage', '1v4'];
+      const valid = ['Remplissage', '1v4', '2v4'];
       currentCasualVaianaSub = valid.includes(opt) ? opt : 'Remplissage';
       document.querySelectorAll('.casual-vaiana-btn').forEach(btn => {
         const active = btn.getAttribute('data-casual-vaiana') === currentCasualVaianaSub;
@@ -3170,11 +3171,11 @@
       container.classList.remove('hidden');
       const isCasual = isCasualModeSelected();
 
-      // Décontracté (BR -> Décontracté & Résurgence -> Décontracté) : Section Vaiana (Remplissage / 1v4) & Section Tess (Remplissage / Vaiana / Alex / Vaiana et Alex)
+      // Décontracté (BR -> Décontracté & Résurgence -> Décontracté) : Section Vaiana (Remplissage / 1v4 / 2v4) & Section Tess (Remplissage / Vaiana / Alex / Vaiana et Alex)
       if (isCasual) {
         const info = (preset && (preset.playerCategory || preset.companyType)) ? normalizeMatchSquadInfo(preset) : null;
         const initPlayer = info && (info.player === 'tess' || info.player === 'vaiana') ? info.player : currentCasualPlayer;
-        const initVaianaSub = (info && info.player === 'vaiana' && ['Remplissage', '1v4'].includes(info.subOption)) ? info.subOption : currentCasualVaianaSub;
+        const initVaianaSub = (info && info.player === 'vaiana' && ['Remplissage', '1v4', '2v4'].includes(info.subOption)) ? info.subOption : currentCasualVaianaSub;
         const initTessSub = (info && info.player === 'tess' && info.subOption) ? info.subOption : currentCasualTessSub;
 
         container.innerHTML = `
@@ -3192,8 +3193,8 @@
 
           <div id="modalCasualVaianaBox" class="space-y-1.5 pt-2">
             <label class="text-[11px] font-bold text-pink-300 uppercase tracking-wider block">Section Vaiana (Décontracté) :</label>
-            <div class="grid grid-cols-2 gap-2">
-              ${['Remplissage', '1v4'].map(opt => `
+            <div class="grid grid-cols-3 gap-2">
+              ${['Remplissage', '1v4', '2v4'].map(opt => `
                 <button type="button" data-casual-vaiana="${opt}" onclick="selectModalCasualVaianaSub('${opt}')" class="casual-vaiana-btn px-3 py-2.5 rounded-xl text-xs font-extrabold border transition text-center bg-slate-900/80 text-slate-300 border-slate-700 hover:border-pink-500/50">
                   ${opt}
                 </button>
@@ -3648,7 +3649,7 @@
               teammates = ['Vaiana', 'Alex'];
             }
           } else {
-            playerSubOption = ['Remplissage', '1v4'].includes(currentCasualVaianaSub) ? currentCasualVaianaSub : 'Remplissage';
+            playerSubOption = ['Remplissage', '1v4', '2v4'].includes(currentCasualVaianaSub) ? currentCasualVaianaSub : 'Remplissage';
             companyType = 'vaiana';
             squadFormation = playerSubOption;
             casualOption = playerSubOption;
